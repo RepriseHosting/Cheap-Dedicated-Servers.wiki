@@ -1,0 +1,11 @@
+Looking for cheaper high performance computing systems? Dual Xeon CPU is the best option that one can choose for variety of reasons. May it be a 4 core processor or 8 core, doubling it will give you more power and make your machine more reliable and work faster. So why settle for only single CPU?
+
+Dual processors help workloads to scale over more cores helping you to accomplish tasks faster compared to single processor. Generally media and graphics require high computing power and distributing your workload over more cores will help to complete your task smoother and much faster. The system works with double efficiency to give you more power and make things work faster.
+
+Xeon is a 400 MHz Pentium mircorprocessor manufactured by Intel Coperation. They are highly used in enterprise servers and workstations. These processors are capable of multiprocessing sharing on the same 100 Mhz bus. It provides a faster bus support to carry data between the processor, RAM and I/O devices. Hence they are more preferred over Core processors in the hosting industry.
+
+Xeon processors are generally used by professional people like architects, graphic designers, video and photo editors. People who require to run high reliability and performance always look out for Xeon processors. Xeon has more cores and can handle more memory compared to Core processors. Hence they are more preferred by professionals.
+
+Choosing the right server for your requirements is very important. If you are looking for a multi-tasking machine with high performance then Intel Xeon processors are the best that you can choose for your next dedicated server. There are numerous web hosts that offer cheap dedicated servers with Xeon processors. They also provide hyperthreading that doubles your processor cores to help distribute workloads and make your accomplish tasks faster.
+
+Finally your business requires the right hardware and choosing the correct dedicated server plan with a reliable processor will help grow your business and boost your sales online. If you are looking for a [cheap dedicated server](http://www.reprisehosting.com/dedicated-servers/) then you can always research through their hardware pricing apart from their reviews in different forum websites.
